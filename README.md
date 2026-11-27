@@ -134,3 +134,22 @@ Finally, if you still can not get this module to work, [open a new issue](https:
 # License
 
 Copyright &copy; 2017, Josh Junon. Licensed under the [MIT license](LICENSE.txt).
+
+
+---
+
+## Integration and setup assistance
+
+This repository contains the `better-exceptions` Python project. The original project credit and license remain with their respective authors; see [LICENSE.txt](LICENSE.txt). This repository does not claim authorship of the upstream library.
+
+Separately scoped paid assistance may be available for:
+- Installing and configuring Python exception formatting in a Windows or Linux environment
+- Integrating exception reporting into an existing Python application
+- Troubleshooting reproducible logging or traceback-display issues
+- Reviewing safe logging practices to avoid exposing secrets or personal data
+
+Any work must be agreed in writing first, including scope, price, delivery time, and access requirements. No paid support is included with this open-source code.
+
+**Request setup or troubleshooting help:** [Open a project enquiry](https://github.com/Bharath200359/better-exceptions/issues/new?title=Project%20enquiry%20-%20Python%20exception%20setup)
+
+Describe the Python version, operating system, and issue with sensitive information removed. Never post passwords, API keys, private source code, or customer data in a public issue.
